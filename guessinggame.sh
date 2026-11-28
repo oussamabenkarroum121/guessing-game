@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
 
-# Guessing Game: guess how many regular files are in this directory.
-
 count_files() {
     find . -maxdepth 1 -type f | wc -l
 }
