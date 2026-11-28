@@ -1,5 +1,3 @@
-# Generate README.md with project information and the Bash script line count.
-
 README.md: guessinggame.sh makefile
 	@printf '# Guessing Game\n\n' > README.md
 	@printf 'A Bash program that asks the user to guess the number of regular files in the current directory.\n\n' >> README.md
